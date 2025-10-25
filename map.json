@@ -1,0 +1,25 @@
+[
+    {
+        "name" : "JOLLIBEE",
+        "description" : "Fast Food Restaurant",
+        "lat" :  8.3673013,
+        "lng" : 124.8652139,
+        "img" : "https://i.pinimg.com/originals/4a/c9/6c/4ac96cf93e07bb096431538005c1b077.jpg"
+    },
+
+    {
+        "name" : "RICE UP",
+        "description" : "street foods and milktea",
+        "lat" :  8.3674230, 
+        "lng" : 124.8648420,
+        "img" : "https://images.deliveryhero.io/image/fd-ph/LH/vskh-hero.jpg"
+    },
+
+    {
+        "name" : "CHARD'Z LECHON MANOK & LIEMPO",
+        "description" : "delicious lechon manok and liempo",
+        "lat" :   8.3649297, 
+        "lng" : 124.8655884,
+        "img" : "https://i.ytimg.com/vi/z5SjC8S9XXs/maxresdefault.jpg"
+    }
+]
